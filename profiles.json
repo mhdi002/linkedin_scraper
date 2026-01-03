@@ -1,0 +1,472 @@
+[
+  {
+    "profile_id": "afarin-bayat",
+    "name": "Afarin Bayat",
+    "headline": "Data scientist",
+    "location": "Tehran Province, Iran",
+    "about": "",
+    "experience": [
+      {
+        "title": "Data Scientist",
+        "employment_type": "Snapp! · Full-time",
+        "duration": "Jul 2023 - Jun 2025 · 2 yrs",
+        "location": "Tehran, Tehran Province, Iran · Remote"
+      },
+      {
+        "title": "Business Intelligence Developer",
+        "employment_type": "Ghadir Cement Holding Co. · Full-time",
+        "duration": "Apr 2023 - Jul 2023 · 4 mos",
+        "location": "Tehran Province, Iran · On-site"
+      },
+      {
+        "title": "Data Analyst",
+        "employment_type": "Rahbaran Farda-راهبران فردا · Full-time",
+        "duration": "Nov 2022 - Apr 2023 · 6 mos",
+        "location": "Iran · Hybrid"
+      },
+      {
+        "title": "Data Scientist",
+        "employment_type": "Taha Startup Studio · Part-time",
+        "duration": "Nov 2018 - Oct 2022 · 4 yrs",
+        "location": "Tehran, Iran · Remote"
+      },
+      {
+        "title": "Teaching Assistant",
+        "employment_type": "University of Tehran · Part-time",
+        "duration": "Dec 2019 - Dec 2020 · 1 yr 1 mo",
+        "location": "Tehran Province, Iran"
+      },
+      {
+        "title": "Teaching Assistant",
+        "employment_type": "Allameh Tabataba'i University · Part-time",
+        "duration": "Dec 2016 - Dec 2018 · 2 yrs 1 mo",
+        "location": "Tehran Province, Iran"
+      },
+      {
+        "title": "Researcher",
+        "company": "boursenews",
+        "duration": "2018 - 2018 · Less than a year"
+      },
+      {
+        "title": "Scientific Researcher",
+        "company": "Nikradpeyk",
+        "duration": "2016 - 2016 · Less than a year"
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Tehran",
+        "degree": "Master of Science - MS, Mathematical Statistics and Probability",
+        "year": "2018"
+      },
+      {
+        "school": "Allameh Tabataba'i University",
+        "degree": "Bachelor of Science - BS, Statistics",
+        "year": "2014 - 2018"
+      }
+    ],
+    "skills": [
+      "Microsoft SQL Server",
+      "Data Science",
+      "Python (Programming Language)",
+      "PostgreSQL",
+      "Web Scraping",
+      "Microsoft Power BI",
+      "Research",
+      "IBM SPSS",
+      "LaTeX",
+      "Teaching",
+      "SPSS Clementine"
+    ],
+    "activities": [
+      {
+        "content": "فرصت کارآموزی در تیم هوش مصنوعی شرکت ADM\n\nشرکت ADM (ادمیرال) در راستای توسعه‌ی فعالیت‌های خود در حوزه‌ی مدل‌های زبانی بزرگ (LLM)، از دانشجویان و فارغ‌التحصیلان مستعد برای همکاری در تیم هوش مصنوعی دعوت",
+        "engagement": "205",
+        "type": "post"
+      },
+      {
+        "content": "نظام آموزش و پرورش ایران بیشتر روی حفظیات و نمره تمرکز داشت، اما جایی برای یادگیری مهارت‌های زندگی، مثل بلوغ عاطفی، خالی بود. \n\nنتیجه‌اش؟ تو محیط کار با اولین چالش ارتباطی یا تعارض، به مشکل می‌خوریم. ",
+        "engagement": "1,441",
+        "type": "post"
+      },
+      {
+        "content": "شرکت ورانگر با همکاری دانشگاه تهران، سلسله رویدادهای «به سوی آینده» را برگزار می‌کند. در همایش دی‌ماه با عنوان «سازمان، نوآوری و استراتژی باز»، جناب آقای دکتر شهرام خلیل‌نژاد به بررسی مفاهیمی نوین در ",
+        "engagement": "135",
+        "type": "post"
+      },
+      {
+        "content": "یه خبر عالی دارم براتون!\n\nدکتر علی شریفی زارچی این ترم قراره یک دوره بی‌نظیر رو در دانشگاه صنعتی شریف ارائه بدن!\n\nاین دوره که به صورت آنلاین و زنده هم برگزار میشه، یک فرصت فوق‌العاده برای علاقه‌مندان ",
+        "engagement": "1,287",
+        "type": "post"
+      },
+      {
+        "content": "هنوز هم بسیاری از افراد با داده محور بودن ذاتی علم آمار غریبه‌اند و این علم را جدای از علم داده می‌دانند!\nآقای دکتر صفری Abdollah Safari در این ویدئو چالش‌هایی از جنس درست شناخته نشدن علم آمار به خوبی",
+        "engagement": "23",
+        "type": "post"
+      }
+    ],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:05:38.560418"
+  },
+  {
+    "profile_id": "majid-arasteh-b2829936",
+    "name": "Majid Arasteh",
+    "headline": "Ph.D, Data science, Machine learning, Deep learning",
+    "location": "Tehran Province, Iran",
+    "about": "About",
+    "experience": [
+      {
+        "title": "Data Analyst",
+        "employment_type": "MOE · Full-time",
+        "duration": "Jan 2019 - Present · 7 yrs 1 mo",
+        "location": "Tehran, Tehran Province, Iran"
+      },
+      {
+        "title": "Lecturer",
+        "employment_type": "Hamrahe Aval (MCI) همراه اول · Seasonal",
+        "duration": "Feb 2023 - Mar 2023 · 2 mos",
+        "location": "Tehran, Tehran Province, Iran"
+      },
+      {
+        "title": "Researcher",
+        "employment_type": "MUT · Full-time",
+        "duration": "Aug 2012 - Feb 2016 · 3 yrs 7 mos",
+        "location": "Tehran, Tehran Province, Iran · On-site"
+      },
+      {
+        "title": "Scientific Researcher",
+        "employment_type": "MOE · Full-time",
+        "duration": "Nov 2011 - Jan 2013 · 1 yr 3 mos",
+        "location": "Tehran, Tehran Province, Iran · On-site"
+      }
+    ],
+    "education": [
+      {
+        "school": "K. N. Toosi University of Technology",
+        "degree": "Doctor of Philosophy (PhD), Information Technology (IT) engineering",
+        "year": "2015 - 2019"
+      },
+      {
+        "school": "Malek Ashtar University of Technology",
+        "degree": "Master's degree, Information Technology",
+        "year": "Sep 2009 - Feb 2012"
+      },
+      {
+        "school": "IAU",
+        "degree": "Bachelor's degree, Computer/Information Technology Administration and Management",
+        "year": "Sep 2005 - Jul 2009"
+      }
+    ],
+    "skills": [
+      "Protege",
+      "C (Programming Language)",
+      "C#",
+      "Microsoft SQL Server",
+      "MySQL",
+      "Research Skills",
+      "XACML",
+      "Scikit-Learn",
+      "TensorFlow",
+      "Matplotlib",
+      "Deep Learning",
+      "Machine Learning",
+      "Data Science",
+      "Tableau",
+      "Pandas",
+      "NumPy",
+      "Java",
+      "Programming",
+      "Network Security",
+      "Databases"
+    ],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:09:44.924934"
+  },
+  {
+    "profile_id": "ali-esmaeelpoor",
+    "name": "Ali Esmaeelpoor",
+    "headline": "👉 Digital Transformation & Learning Leader | Data-Driven Innovation Strategist | FinTech & EdTech Expert | PhD Student in IT Management",
+    "location": "Tehran, Tehran Province, Iran",
+    "about": "About",
+    "experience": [],
+    "education": [],
+    "skills": [
+      "Digital Transformation",
+      "Knowledge Management",
+      "Business Analysis",
+      "Database Administration",
+      "Team Management",
+      "Project Management",
+      "Web Development",
+      "SQL",
+      "Tableau",
+      "Data Analysis",
+      "Data Visualization",
+      "Research",
+      "Management",
+      "Statistics",
+      "Financial Analysis",
+      "Microsoft Power BI",
+      "Microsoft Power Query",
+      "Communication",
+      "Financial Data",
+      "Data Science",
+      "Machine Learning",
+      "Business Intelligence (BI)",
+      "Analytical Skills",
+      "Training and Development (HR)",
+      "Learning Management",
+      "L&D Strategy",
+      "Training Program Development",
+      "Python (Programming Language)",
+      "WordPress",
+      "Microsoft SQL Server",
+      "Software Development",
+      "Social Media Marketing",
+      "HTML",
+      "Photoshop",
+      "Strategic Planning",
+      "PHP",
+      "Microsoft Excel",
+      "Microsoft Office",
+      "Microsoft PowerPoint",
+      "Microsoft Word"
+    ],
+    "activities": [
+      {
+        "content": "چه جالب\nدر قالب طنز\nتلاش‌های مستمر پشت\nموفقیت\nرو به تصویر کشیده\n😁👏👏",
+        "engagement": "1",
+        "type": "post"
+      },
+      {
+        "content": "در مسیر حرفه‌ای جدیدم، با توجه به اینکه دانشجوی دکتری مدیریت فناوری اطلاعات هستم و سابقه کار عملی در تحلیل داده‌های مالی، اقتصاد رفتاری، روانشناسی و کسب‌وکار دارم،\nاولویت اول من فعالیت در حوزه دیتا و ",
+        "engagement": "115",
+        "type": "post"
+      },
+      {
+        "content": "چند وقتی بود که درگیر دیتابیس یک سامانه قدیمی یکی از همکارانم بودم که طی چند سال، هزاران رکورد اطلاعات در آن جمع شده بود.\nمستنداتی وجود نداشت و مسیر مشخصی هم برای خروجی گرفتن وجود نداشت. عملاً تنها را",
+        "engagement": "7",
+        "type": "post"
+      },
+      {
+        "content": "حدود ۲۲ سال پیش، پایان‌نامه کارشناسی‌ام را روی طراحی و پیاده‌سازی یک گروه مباحثاتی چندرسانه‌ای نوشتم.\nآن زمان ابزارها ساده بودند، سرعت اینترنت محدود بود و واژه‌هایی مثل «پلتفرم تعاملی» یا «تحلیل رفتار",
+        "engagement": "15",
+        "type": "post"
+      },
+      {
+        "content": "رفیق،\nدوست،\nو همکار\nدوست داشتنی\n🌹🌹🌹🌹🌹\nبا آرزوی صحت و سلامتی کامل سید محسن عزیز\n🙏🙏🙏\n\nShout out to, the person I connected with the most on LinkedIn this year.",
+        "engagement": "0",
+        "type": "post"
+      },
+      {
+        "content": "حضور در این دوره، افتخاری بزرگ بود.\n\nاستاد گران‌قدر و هم‌دوره‌های عزیزم در این دوره، گنجی هستند که به قول معروف، سال‌های سال پزشو را می‌دهم!\n\n\n\n\n\nهمانطور که فناوری، دنیای کار را متحول می‌کند، نقش مناب",
+        "engagement": "18",
+        "type": "post"
+      },
+      {
+        "content": "٢١مین کنفرانس بین المللی مدیریت",
+        "engagement": "10",
+        "type": "post"
+      },
+      {
+        "content": "آینده منابع انسانی: چهار سناریو از Deloitte\n\nتحقیق جذاب Deloitte با رویکرد سناریونویسی، آینده منابع انسانی را در چهار سناریو بررسی می‌کند. تکنولوژی و اتوماسیون، با وجود افزایش بهره‌وری، چالش‌هایی مانن",
+        "engagement": "8",
+        "type": "post"
+      },
+      {
+        "content": "I’m happy to share that I’ve obtained a new certification: دوره آموزش تحلیل داده‌های منابع انسانی - HR Data Analysis from Maktabkhooneh (مکتب‌خونه)!",
+        "engagement": "46",
+        "type": "post"
+      },
+      {
+        "content": "21مین رویداد فیناپ:\n🚀 ادغام سواد مالی در محصولات فین‌تک؛ ضرورتی که نمی‌توان نادیده گرفت!\n\nدر رویداد فیناپ، همکار خوب من در دیجی‌پی، محمدحسن فرازمند () ارائه‌ای insightful درباره نقش سواد مالی در محصول",
+        "engagement": "38",
+        "type": "post"
+      }
+    ],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:16:27.526835"
+  },
+  {
+    "profile_id": "danyal-r",
+    "name": "Danyal R.",
+    "headline": "",
+    "location": "Tehran, Tehran Province, Iran",
+    "about": "",
+    "experience": [
+      {
+        "title": "Programmer",
+        "employment_type": "LinkedIn · Freelance",
+        "duration": "Dec 2025 - Present · 2 mos",
+        "location": "Skills: Python (Programming Language)"
+      },
+      {
+        "title": "Data Scientist",
+        "employment_type": "Kaggle · Freelance",
+        "duration": "Nov 2025 - Present · 3 mos",
+        "location": "Iran"
+      },
+      {
+        "title": "Data Scientist",
+        "employment_type": "GitHub · Freelance",
+        "duration": "Oct 2025 - Present · 4 mos",
+        "location": "Skills: Data Science · Deep Learning · Artificial Intelligence (AI) · PyTorch · Scikit-Learn · Pandas (Software) · TensorFlow"
+      }
+    ],
+    "education": [
+      {
+        "school": "Taleghani",
+        "degree": "Associate's degree, Computer Science",
+        "year": "2025 - 2032"
+      }
+    ],
+    "skills": [
+      "Python (Programming Language)",
+      "Artificial Intelligence (AI)",
+      "Deep Learning",
+      "Machine Learning",
+      "Data Science",
+      "Data Analysis",
+      "Data Mining",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-Learn",
+      "Pandas (Software)"
+    ],
+    "activities": [
+      {
+        "content": "۴ کتابخانه ضروری که هر دیتاساینتیستی در پایتون باید بلد باشه! 📊⌨️💻\nاگر تازه وارد دنیای دیتاساینس شدی یا می‌خوای ابزارهای اصلی‌ات رو محکم کنی، این ۴ تا کتابخانه مثل «چهار پایه میز» کار تو هستن:\n\n1- Num",
+        "engagement": "2",
+        "type": "post"
+      }
+    ],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:19:27.272909"
+  },
+  {
+    "profile_id": "elahehmalekzadeh2012",
+    "name": "Elaheh Malekzadeh",
+    "headline": "Software Engineer | Specialized in E-commerce | Applied AI Researcher",
+    "location": "Tehran Province, Iran",
+    "about": "About",
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "Tehran University of Medical Sciences (TUMS)",
+        "duration": "Sep 2018 - Present · 7 yrs 5 mos",
+        "location": "Tehran Province, Iran · Hybrid"
+      },
+      {
+        "title": "Search Engine Optimization Specialist",
+        "employment_type": "Newsaadshop.ir · Full-time",
+        "duration": "Sep 2015 - Jun 2017 · 1 yr 10 mos"
+      },
+      {
+        "title": "Search Engine Optimization Specialist",
+        "employment_type": "Khorshidjahan.com · Full-time",
+        "duration": "Feb 2017 - May 2017 · 4 mos",
+        "location": "On-site"
+      },
+      {
+        "title": "Software Consultant",
+        "company": "Alisadr Tourism Co.",
+        "duration": "Dec 2013 - Oct 2014 · 11 mos",
+        "location": "Skills: ASP.NET · Language Integrated Query (LINQ) · Business Analytics · Microsoft SQL Server · C# · Database Design"
+      },
+      {
+        "title": "Information Technology Staff",
+        "employment_type": "Alisadr Tourism Co. · Full-time",
+        "duration": "Oct 2012 - Oct 2013 · 1 yr 1 mo",
+        "location": "Skills: Software Project Management · Business Analytics · Microsoft SQL Server · C# · Servers · Database Design · Search Engine Optimization (SEO)"
+      },
+      {
+        "title": "Software Developer",
+        "company": "Rabet Pardaz Ariyan",
+        "duration": "Jun 2010 - Sep 2012 · 2 yrs 4 mos",
+        "location": "Skills: ASP.NET · Java · Language Integrated Query (LINQ) · Business Analytics · Cascading Style Sheets (CSS) · Microsoft SQL Server · HTML · C#"
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Isfahan",
+        "degree": "Master, Information Technology",
+        "year": "2013 - 2016"
+      },
+      {
+        "school": "Payame Noor University (Distance Education)",
+        "degree": "Bachelor's Degree, Software Engineering",
+        "year": "2004 - 2009"
+      }
+    ],
+    "skills": [],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:22:16.372231"
+  },
+  {
+    "profile_id": "alimostajeran",
+    "name": "Let’s do a quick security check",
+    "headline": "",
+    "location": "",
+    "about": "",
+    "experience": [],
+    "education": [],
+    "skills": [],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:26:15.871703"
+  },
+  {
+    "profile_id": "reza-goudarzi-b534b3389",
+    "name": "Join LinkedIn",
+    "headline": "",
+    "location": "",
+    "about": "",
+    "experience": [],
+    "education": [],
+    "skills": [],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:28:14.258242"
+  },
+  {
+    "profile_id": "nasim-karimian-67b543260",
+    "name": "Join LinkedIn",
+    "headline": "",
+    "location": "",
+    "about": "",
+    "experience": [],
+    "education": [],
+    "skills": [],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:30:13.118499"
+  },
+  {
+    "profile_id": "amirhosseinhosseinics",
+    "name": "Join LinkedIn",
+    "headline": "",
+    "location": "",
+    "about": "",
+    "experience": [],
+    "education": [],
+    "skills": [],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:32:04.683405"
+  },
+  {
+    "profile_id": "nedajalili",
+    "name": "Join LinkedIn",
+    "headline": "",
+    "location": "",
+    "about": "",
+    "experience": [],
+    "education": [],
+    "skills": [],
+    "activities": [],
+    "connections": [],
+    "extracted_at": "2026-01-04T01:34:03.922321"
+  }
+]

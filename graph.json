@@ -1,0 +1,154 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "Afarin Bayat",
+      "headline": "Data scientist",
+      "skills": [
+        "Microsoft SQL Server",
+        "Data Science",
+        "Python (Programming Language)",
+        "PostgreSQL",
+        "Web Scraping",
+        "Microsoft Power BI",
+        "Research",
+        "IBM SPSS",
+        "LaTeX",
+        "Teaching",
+        "SPSS Clementine"
+      ],
+      "id": "afarin-bayat"
+    },
+    {
+      "name": "Majid Arasteh",
+      "headline": "Ph.D, Data science, Machine learning, Deep learning",
+      "skills": [
+        "Protege",
+        "C (Programming Language)",
+        "C#",
+        "Microsoft SQL Server",
+        "MySQL",
+        "Research Skills",
+        "XACML",
+        "Scikit-Learn",
+        "TensorFlow",
+        "Matplotlib",
+        "Deep Learning",
+        "Machine Learning",
+        "Data Science",
+        "Tableau",
+        "Pandas",
+        "NumPy",
+        "Java",
+        "Programming",
+        "Network Security",
+        "Databases"
+      ],
+      "id": "majid-arasteh-b2829936"
+    },
+    {
+      "name": "Ali Esmaeelpoor",
+      "headline": "\ud83d\udc49 Digital Transformation & Learning Leader | Data-Driven Innovation Strategist | FinTech & EdTech Expert | PhD Student in IT Management",
+      "skills": [
+        "Digital Transformation",
+        "Knowledge Management",
+        "Business Analysis",
+        "Database Administration",
+        "Team Management",
+        "Project Management",
+        "Web Development",
+        "SQL",
+        "Tableau",
+        "Data Analysis",
+        "Data Visualization",
+        "Research",
+        "Management",
+        "Statistics",
+        "Financial Analysis",
+        "Microsoft Power BI",
+        "Microsoft Power Query",
+        "Communication",
+        "Financial Data",
+        "Data Science",
+        "Machine Learning",
+        "Business Intelligence (BI)",
+        "Analytical Skills",
+        "Training and Development (HR)",
+        "Learning Management",
+        "L&D Strategy",
+        "Training Program Development",
+        "Python (Programming Language)",
+        "WordPress",
+        "Microsoft SQL Server",
+        "Software Development",
+        "Social Media Marketing",
+        "HTML",
+        "Photoshop",
+        "Strategic Planning",
+        "PHP",
+        "Microsoft Excel",
+        "Microsoft Office",
+        "Microsoft PowerPoint",
+        "Microsoft Word"
+      ],
+      "id": "ali-esmaeelpoor"
+    },
+    {
+      "name": "Danyal R.",
+      "headline": "",
+      "skills": [
+        "Python (Programming Language)",
+        "Artificial Intelligence (AI)",
+        "Deep Learning",
+        "Machine Learning",
+        "Data Science",
+        "Data Analysis",
+        "Data Mining",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-Learn",
+        "Pandas (Software)"
+      ],
+      "id": "danyal-r"
+    },
+    {
+      "name": "Elaheh Malekzadeh",
+      "headline": "Software Engineer | Specialized in E-commerce | Applied AI Researcher",
+      "skills": [],
+      "id": "elahehmalekzadeh2012"
+    },
+    {
+      "name": "Let\u2019s do a quick security check",
+      "headline": "",
+      "skills": [],
+      "id": "alimostajeran"
+    },
+    {
+      "name": "Join LinkedIn",
+      "headline": "",
+      "skills": [],
+      "id": "reza-goudarzi-b534b3389"
+    },
+    {
+      "name": "Join LinkedIn",
+      "headline": "",
+      "skills": [],
+      "id": "nasim-karimian-67b543260"
+    },
+    {
+      "name": "Join LinkedIn",
+      "headline": "",
+      "skills": [],
+      "id": "amirhosseinhosseinics"
+    },
+    {
+      "name": "Join LinkedIn",
+      "headline": "",
+      "skills": [],
+      "id": "nedajalili"
+    }
+  ],
+  "links": []
+}
